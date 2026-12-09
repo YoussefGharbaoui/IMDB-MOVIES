@@ -1,0 +1,11 @@
+# Virtual environment 
+.venv/
+.env
+
+# Data
+data/*
+!data/data dictionary/
+
+# Archives and backups
+*.zip
+*_backup.csv
