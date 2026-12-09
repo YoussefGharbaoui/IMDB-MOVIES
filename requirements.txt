@@ -4,3 +4,8 @@ pymysql
 cryptography
 python-dotenv
 pytest
+matplotlib
+seaborn
+numpy
+scikit-learn
+statsmodels
