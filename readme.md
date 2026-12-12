@@ -24,5 +24,5 @@ Python (pandas, SQLAlchemy), MySQL, Jupyter Notebook, pytest, GitHub Actions
 
 ## Author
 
-**Youssef Gharbaoui**, Data Analysis & AI student
-**Ziyad Damgui**, Data Analysis & AI student
+- **Youssef Gharbaoui**, Data Analysis & AI student
+- **Ziyad Damgui**, Data Analysis & AI student
