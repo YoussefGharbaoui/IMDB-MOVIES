@@ -1,0 +1,6 @@
+plot : string 
+poster_url : url 
+interests : string
+keywords : string
+production_companies : string
+filming_locations : string
