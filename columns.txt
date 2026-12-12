@@ -1,93 +1,26 @@
-
-============================================================
-                 IMDb MOVIES PROJECT
-              SELECTED COLUMNS FOR ANALYSIS
-============================================================
-
-PROJECT OBJECTIVE:
-Select the most relevant variables from the IMDb dataset
-to perform Data Cleaning, Missing Values Imputation,
-Exploratory Data Analysis (EDA), and Business Analysis.
-
-The selected columns were chosen according to their
-importance for the project objective: identifying the
-best 100 movies for a fictional streaming platform.
-
-------------------------------------------------------------
-1. IDENTIFICATION
-------------------------------------------------------------
-
-Columns:
-- imdb_id
-- title
-
-------------------------------------------------------------
-2. TEMPORAL INFORMATION
-------------------------------------------------------------
-
-Columns:
-- search_year
-- release_year
-- release_decade
-- release_date_precision
-
-------------------------------------------------------------
-3. GENERAL INFORMATION
-------------------------------------------------------------
-
-Columns:
-- is_adult
-- production_status
-- certificate
-- runtime_seconds
-
-------------------------------------------------------------
-4. IMDb EVALUATION
-------------------------------------------------------------
-
-Columns:
-- imdb_rating
-- imdb_votes
-- metascore
-- user_reviews_count
-
-------------------------------------------------------------
-5. FINANCIAL INFORMATION
-------------------------------------------------------------
-
-Columns:
-- budget_amount
-- budget_currency
-- gross_worldwide_amount
-- gross_worldwide_currency
-
-------------------------------------------------------------
-6. AWARDS AND RECOGNITION
-------------------------------------------------------------
-
-Columns:
-- award_wins
-- prestigious_award_name
-
-------------------------------------------------------------
-7. ARTISTIC INFORMATION
-------------------------------------------------------------
-
-Columns:
-- genres
-- languages
-- directors
-- producers
-
-------------------------------------------------------------
-8. SIMILAR MOVIES
-------------------------------------------------------------
-
-Columns:
-- similar_movie_ids
-- similar_movie_titles
-
-------------------------------------------------------------
-============================================================
-                  END OF DOCUMENT
-============================================================
+imdb_id : id
+search_year : int
+title : string
+release_year : int
+is_adult : boolean
+production_status : string
+certificate : string
+runtime_seconds : int
+release_date_precision : string
+imdb_rating : float
+imdb_votes : int
+metascore : int
+user_reviews_count : int
+budget_amount : int
+budget_currency : string
+gross_worldwide_amount : int
+gross_worldwide_currency : string
+award_wins : int
+pretigious_award_name : string
+genres : string
+languages : string
+similar_movie_ids : string 
+similar_movie_titles : string
+directors : string
+producers : string
+release_decade : int
