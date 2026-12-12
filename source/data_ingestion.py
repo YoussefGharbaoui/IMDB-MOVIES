@@ -44,7 +44,7 @@ def load(df: pd.DataFrame) -> None:
 
 def main() -> None:
     logging.basicConfig(level=logging.INFO)
-    load_dotenv("sql.env")
+    load_dotenv(".env")
     df = transform(extract(Path(os.environ["DATA_DIR"])))
     load(df)
     log.info("Loaded %d rows", len(df))

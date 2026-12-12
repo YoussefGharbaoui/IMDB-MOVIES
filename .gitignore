@@ -1,6 +1,6 @@
 # Virtual environment 
 .venv/
-sql.env
+.env
 
 # Data
 data/*
