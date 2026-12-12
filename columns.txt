@@ -1,0 +1,93 @@
+
+============================================================
+                 IMDb MOVIES PROJECT
+              SELECTED COLUMNS FOR ANALYSIS
+============================================================
+
+PROJECT OBJECTIVE:
+Select the most relevant variables from the IMDb dataset
+to perform Data Cleaning, Missing Values Imputation,
+Exploratory Data Analysis (EDA), and Business Analysis.
+
+The selected columns were chosen according to their
+importance for the project objective: identifying the
+best 100 movies for a fictional streaming platform.
+
+------------------------------------------------------------
+1. IDENTIFICATION
+------------------------------------------------------------
+
+Columns:
+- imdb_id
+- title
+
+------------------------------------------------------------
+2. TEMPORAL INFORMATION
+------------------------------------------------------------
+
+Columns:
+- search_year
+- release_year
+- release_decade
+- release_date_precision
+
+------------------------------------------------------------
+3. GENERAL INFORMATION
+------------------------------------------------------------
+
+Columns:
+- is_adult
+- production_status
+- certificate
+- runtime_seconds
+
+------------------------------------------------------------
+4. IMDb EVALUATION
+------------------------------------------------------------
+
+Columns:
+- imdb_rating
+- imdb_votes
+- metascore
+- user_reviews_count
+
+------------------------------------------------------------
+5. FINANCIAL INFORMATION
+------------------------------------------------------------
+
+Columns:
+- budget_amount
+- budget_currency
+- gross_worldwide_amount
+- gross_worldwide_currency
+
+------------------------------------------------------------
+6. AWARDS AND RECOGNITION
+------------------------------------------------------------
+
+Columns:
+- award_wins
+- prestigious_award_name
+
+------------------------------------------------------------
+7. ARTISTIC INFORMATION
+------------------------------------------------------------
+
+Columns:
+- genres
+- languages
+- directors
+- producers
+
+------------------------------------------------------------
+8. SIMILAR MOVIES
+------------------------------------------------------------
+
+Columns:
+- similar_movie_ids
+- similar_movie_titles
+
+------------------------------------------------------------
+============================================================
+                  END OF DOCUMENT
+============================================================
