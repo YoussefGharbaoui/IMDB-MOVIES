@@ -24,3 +24,5 @@ similar_movie_titles : string
 directors : string
 producers : string
 release_decade : int
+gross_minus_budget
+gross_to_budget_ratio 
