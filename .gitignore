@@ -9,3 +9,6 @@ data/*
 # Archives and backups
 *.zip
 *_backup.csv
+__pycache__/
+*.pyc
+.venv/
