@@ -53,8 +53,8 @@ les 100 meilleurs films selon plusieurs critères :
 --------------------------------------------------------
 */
 
-create database if not exists movies_db;
-USE movies_db;
+create database if not exists imdb_movies;
+USE imdb_movies;
 
 # Objectif : Combien de films différents contient notre dataset
 select count(distinct imdb_id) from all_data ;
@@ -110,7 +110,7 @@ order by total_movies desc limit 10;
 -- Objectif : Identifier les années ayant plus de 500 films avec une note IMDb supérieure ou égale à 7.
 select search_year , count(*) as total_movies from all_data
 where search_year is not null
-and imdb_rating > 7
+and imdb_rating > 5
 group by search_year having count(*) > 500
 order by total_movies desc limit 10;
 
@@ -164,4 +164,17 @@ and gross_worldwide_amount > budget_amount
 order by imdb_rating desc limit 100;
 
 
+select title,imdb_rating , release_year ,gross_worldwide_amount,budget_amount, gross_minus_budget
+from all_data
+where budget_amount = 0;
 
+
+use imdb_movies;
+
+select * from all_data
+where imdb_votes is not null
+and budget_amount is not null
+and gross_worldwide_amount is not null
+and imdb_votes is not null 
+and budget_currency = 'USD'
+order by release_year asc;
